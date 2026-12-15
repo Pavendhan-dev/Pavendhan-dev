@@ -1,45 +1,111 @@
 # Hi, I'm Pavendhan B 👋
 
-### Aspiring AI/ML Engineer | Python | Machine Learning | NLP | Generative AI
+### Aspiring AI/ML Engineer | Python Developer | Machine Learning | NLP | Generative AI
 
-I am a Computer Science and Engineering student focused on building practical software and AI-powered applications. I enjoy working with Python, machine learning, natural language processing, and data analysis.
+I'm a Computer Science and Engineering student passionate about developing intelligent applications and solving real-world problems using Artificial Intelligence, Machine Learning, and Python.
 
-- 🔭 Building and improving AI/ML projects
-- 🌱 Learning and practising machine learning, NLP, Generative AI, and backend development
-- 💡 Interested in AI/ML Engineer and Python Developer opportunities
+I enjoy building AI-powered applications, exploring machine learning algorithms, and working with data to develop practical solutions.
+
+- 🔭 Building AI-powered applications and intelligent automation solutions.
+- 🌱 Learning Generative AI, LLMs, RAG, and advanced Machine Learning.
+- 💡 Interested in AI Engineering, Machine Learning, NLP, and Data Science.
+- 🎯 Aspiring to contribute to innovative AI/ML projects and software solutions.
 - 📍 Tamil Nadu, India
 
-## Technical Skills
+---
 
-- **Programming:** Python, SQL
-- **AI/ML:** Machine Learning, Natural Language Processing (NLP), Generative AI fundamentals
-- **Libraries/Frameworks:** Add only the libraries and frameworks you have used in your projects
-- **Tools:** Git, GitHub, VS Code
+## 🛠️ Technical Skills
 
-## Featured Projects
+**Programming Languages**
+- Python
+- SQL
 
-### [AI Resume Analyzer](https://github.com/Pavendhan-dev/AI-Resume-Analyzer)
-A Python-based application for analysing resumes against job descriptions. The project has been described as using resume text extraction, skill extraction, semantic matching, and AI-assisted recommendations. See the repository README for the exact implemented features and setup.
+**AI & Machine Learning**
+- Artificial Intelligence
+- Machine Learning
+- Natural Language Processing (NLP)
+- Generative AI
+- Semantic Search
 
-### AI Lead Generation
-A project/workflow focused on AI-assisted lead generation. Add the repository link and a concise description of the implemented workflow after confirming the public repository contents.
+**Frameworks & Libraries**
+- Streamlit
+- FastAPI
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
-### Netflix Data Project
-A data analysis project. Add the repository link, dataset source, analysis questions, and visualisations that are actually included.
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+- Google Gemini API
 
-### Titanic Survival Prediction
-A machine-learning practice project using the Titanic dataset. Document the actual preprocessing, models, evaluation metrics, and results present in the repository.
+---
 
-## Education
+## 🚀 Featured Projects
+
+### 1. AI Resume Analyzer
+**Technologies:** Python, NLP, Streamlit, Gemini API
+
+An AI-powered application that analyses resumes against job descriptions using skill extraction, semantic matching, and AI-assisted recommendations.
+
+🔗 [View Project](https://github.com/Pavendhan-dev/AI-Resume-Analyzer)
+
+### 2. AI Lead Generation Platform
+**Technologies:** Python, FastAPI, React, Google Gemini
+
+A full-stack AI-powered lead generation platform featuring intelligent lead scoring, qualification, automated email nurturing, and CRM pipeline management.
+
+🔗 [View Project](https://github.com/Pavendhan-dev/AI_Lead_Generation_Platform)
+
+### 3. Netflix Data Analysis – Pluto Academy
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+A data analytics project involving Netflix dataset preprocessing, exploratory data analysis (EDA), and data visualization to discover insights and patterns.
+
+🔗 [View Project](https://github.com/Pavendhan-dev/Pluto_AI_Project)
+
+### 4. Titanic Survival Prediction – Pluto Academy
+**Technologies:** Python, Pandas, NumPy, Scikit-learn
+
+A machine learning classification project that predicts passenger survival using data preprocessing, feature engineering, and Logistic Regression, Random Forest, and KNN algorithms.
+
+🔗 [View Project](https://github.com/Pavendhan-dev/Pluto_ML_Project)
+
+---
+
+## 🎓 Education
 
 **B.E. Computer Science and Engineering**  
 Sethu Institute of Technology
 
-## Connect
+---
 
-- GitHub: https://github.com/Pavendhan-dev
-- LinkedIn: https://www.linkedin.com/in/pavendhan-jeeva/
+## 💼 Internship Experience
+
+**AI/ML Intern – Pluto Academy**
+
+Worked on AI/ML-related project development, including data analysis and machine learning applications.
 
 ---
 
-*I value clear documentation, reproducible experiments, and continuous learning.*
+## 📊 GitHub Contributions
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pavendhan-dev&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pavendhan-dev&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [Pavendhan-dev](https://github.com/Pavendhan-dev)
+- LinkedIn: [https://www.linkedin.com/in/pavendhan-jeeva/]
+- Email: [jeevapavendhan777@gmail.com]
+
+---
+
+⭐ *Passionate about learning, building, and innovating with AI and Machine Learning.*
+
