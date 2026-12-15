@@ -102,8 +102,8 @@ Worked on AI/ML-related project development, including data analysis and machine
 ## 🤝 Connect With Me
 
 - GitHub: [Pavendhan-dev](https://github.com/Pavendhan-dev)
-- LinkedIn: [https://www.linkedin.com/in/pavendhan-jeeva/]
-- Email: [jeevapavendhan777@gmail.com]
+- LinkedIn: [Pavendhan B](https://www.linkedin.com/in/pavendhan-jeeva/)
+- Email: [Pavendhan_B](jeevapavendhan777@gmail.com)
 
 ---
 
